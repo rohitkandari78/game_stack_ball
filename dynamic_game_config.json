@@ -7,6 +7,8 @@
   "jump_info": {
     "url": "http://127.0.0.1:%d/dynamic_game_stack_ball/index.html"
   },
+
+
   
   "publisher": "minigame",
   "title": "Stack Ball",
@@ -21,9 +23,14 @@
   "vertical_info": {
     "url": "/dynamic_game_stack_ball/vertical.jpg"
   },
+
+
   
   "desc": "Your ball travels like a brick through colored platforms that prevent it from landing, but as soon as you hit a black one, it's game over!",
   "pictures": [
     "https://res.cheerfulgames2023.com/sg/res/jpg/7c/c9/74dd7d39b69e4428e8ac97e181a3-iin.jpg?x-oss-process=style/hq"
   ]
 }
+
+
+
